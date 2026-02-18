@@ -1,0 +1,12 @@
+"""
+Name:isaackabunga
+date:02/15/2025
+problem:This program formats strings
+"""
+def main():
+    """defines the main function"""
+    name=input("please enter your name: ")
+    print("my name is " + name +"!")
+    
+if __name__== "__main__":
+          main()

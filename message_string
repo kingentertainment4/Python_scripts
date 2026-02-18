@@ -1,0 +1,17 @@
+def main():
+    """define the message using variable strings
+    """
+    name="john"
+    age=30
+    #using the placeholder based on arguement position
+    message="my name is {} and am {} years old." .format(name,age)
+    #using the f string with variable substitution
+    answer=f"my name is {name} and am {age} years old."
+    #using placeholder based on datatype
+    description="my name is %s and am %d years old" %(name,age)
+    print(message)
+    print(answer)
+    print(description)
+if __name__== "__main__":
+    main()
+    
